@@ -2,7 +2,7 @@
 <p align="center">
   <img src="banner.gif" alt="Bannerg" width="600" />
 </p>
-<h1 align="center">👨‍💻 Nguyen Dang Huy | Vider Coder Student </h1>
+<h1 align="center">👨‍💻 Nguyen Dang Huy | Vide Coder Student </h1>
 <h3 align="center">Crafting innovative digital solutions with modern technologies</h3>
 
 ---
@@ -20,7 +20,7 @@ I'm a passionate developer with a knack for creating seamless digital experience
 ```javascript
 const AboutMe = {
     name: "Nguyen Dang Huy",
-    role: "Vider Coder",
+    role: "Vide Coder",
     location: "🌍 Available Worldwide",
     code: ["Java", "C++", "Python"],
     technologies: {
